@@ -1,2 +1,2 @@
 # **Documentation**
-For installation instructions, usage examples, command-line options, and troubleshooting, see the [Usage Guide] (USAGE-GUIDE.md).
+For installation instructions, usage examples, command-line options, and troubleshooting, see the [Usage Guide] (USAGE-GUIDE.md)

@@ -1,2 +1,2 @@
-# IMAGE-SOLVER
-An open-source image and disk forensic triage tool for CTF challanges and authorized forensic investigation
+# **Documentation**
+For installation instructions, usage examples, command-line options, and troubleshooting, see the [Usage Guide] (USAGE-GUIDE.md).
